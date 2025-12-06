@@ -2,7 +2,7 @@
 
 A repository for my EDOPro custom Yu-Gi-Oh cards
 
-o connect the game to your repository, create a file named user_configs.json and place it in edopro's config folder. The file should be structured like this:
+To connect the game to your repository, create a file named user_configs.json and place it in edopro's config folder. The file should be structured like this:
 
 ```
 		{
