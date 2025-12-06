@@ -1,0 +1,1 @@
+# poetry-yugioh-custom-cards
